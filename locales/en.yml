@@ -496,7 +496,7 @@ devs_help_msg:
   × /leavechat: Force the bot to leave a specified chat."
 filters_help_msg:
   "Filters are case insensitive; every time someone says your trigger
-  words, Alita will reply something else! This can be used to create your commands,
+  words, Infinity Guard will reply something else! This can be used to create your commands,
   if desired.
 
 
@@ -561,7 +561,7 @@ formatting_fillings: "<b>Fillings</b>
   - <code>{preview}</code>: Enables link previews (notes only).
 
   - <code>{nonotif}</code>: Disables the notification for that message (notes only)."
-formatting_help_msg: "Alita supports a large number of formatting options to make your messages more expressive. Take a look by clicking the buttons below!
+formatting_help_msg: "Infinity Guard supports a large number of formatting options to make your messages more expressive. Take a look by clicking the buttons below!
 
   *User commands*:
 
@@ -626,7 +626,7 @@ formatting_random: |
   This will randomly choose between sending the first message, "hello", or the second
   message, "how are you".
 
-  Use this to make Alita feel a bit more customised! (only works in filters/notes)
+  Use this to make Infinity Guard feel a bit more customised! (only works in filters/notes)
 
   Example filter:
 
@@ -674,14 +674,14 @@ greetings_help_msg:
 help_about: "@%s  is one of the fastest and most feature-filled group managers.
 
 
-  Alita ✨ is developed and actively maintained by @DivideProjects!
+  Infinity Guard 🛡️ is developed and actively maintained by @InfinityXBots!
 
 
-  Alita has been online since 2020 and has served thousands of groups with hundreds
+  Infinity Guard has been online since 2020 and has served thousands of groups with hundreds
   of thousands of users!
 
 
-  <b>Why Alita:</b>
+  <b>Why Infinity Guard:</b>
 
   - Simple: Easy usage and compatible with many bot commands.
 
@@ -692,10 +692,10 @@ help_about: "@%s  is one of the fastest and most feature-filled group managers.
 
 
   <b>Current Version:</b> %s"
-help_configuration_step-1: "Welcome to the Alita Configuration
+help_configuration_step-1: "Welcome to the Infinity Guard Configuration
 
 
-  The first thing to do is to add Alita ✨ to your group! For doing that, press the
+  The first thing to do is to add Infinity Guard 🛡️ to your group! For doing that, press the
   under button and select your group, then press Done to continue the tutorial."
 help_configuration_step-2: "Ok, well done!
 
@@ -728,7 +728,7 @@ help_configuration_step-3: "Excellent!
 
 
   If you're facing any difficulties in setting up me in your group, so don't hesitate
-  to come in @DivideSupport.
+  to come in @InfinityXBots.
 
   We would love to help you."
 help_donatetext: "So you want to donate? Amazing!
@@ -741,11 +741,11 @@ help_donatetext: "So you want to donate? Amazing!
 
   All the funds would be put into my services such as database, storage, and hosting!
 
-  You can donate by contacting my owner here: @DivideProjectsBot"
+  You can donate by contacting my owner here: @InfinityXBots"
 language_flag: 🇺🇸
 language_name: English
 help_help_msg:
-  "The main entry point and navigation system for Alita Robot.
+  "The main entry point and navigation system for Infinity Guard.
 
   *Navigation Commands:*
 
@@ -947,7 +947,7 @@ reports_help_msg:
   × /reports `mute <N>` / `mute off`: mute a user once N (2-20) different members have open reports against them, until an admin decides and for at most 24 hours. Off by default; never applies to admins or approved users.
 
 
-  To report a user, simply reply to his message with @admin or /report; Alita will
+  To report a user, simply reply to his message with @admin or /report; Infinity Guard will
   then reply with a message stating that admins have been notified.
 
   You MUST reply to a message to report a user; you can't just use @admin to tag
@@ -977,7 +977,7 @@ rules_help_msg:
   × /resetrulesbutton: Reset the text of the rules button to default.
 
   × /resetrulesbtn: Same as above."
-bot_updates_creators_plug: "\nFollow @DivideProjects for more useful bots from my creators."
+bot_updates_creators_plug: "\nFollow @InfinityXBots for more useful bots from my creators."
 bot_updates_make_me_admin: "\n\nMake me admin to use me with my full abilities!"
 warns_help_msg:
   "Keep your members in check with warnings; stop them getting out of
@@ -1521,8 +1521,8 @@ main_bot_command_start: "Starts the Bot"
 main_bot_command_help: "Check Help section of bot"
 
 # Help module strings
-help_info_about_header: "Info & About\n\nHere are some of the FAQs about Alita."
-help_news_channel_text: "Join my <a href='https://t.me/AlitaRobotUpdates'>News Channel</a> to get information on all the latest updates."
+help_info_about_header: "Info & About\n\nLearn more about Infinity Guard."
+help_news_channel_text: "Join the <a href='https://t.me/InfinityXBots'>InfinityXBots channel</a> for updates and support."
 help_all_commands_usage: "All commands start with /"
 help_button_about_me: "About me 👨‍💻"
 help_button_news_channel: "News Channel 📢"
@@ -1530,9 +1530,9 @@ help_button_support_group: "Support Group 👥"
 help_button_configuration: "Configuration ⚙️"
 help_button_about: "About ✨"
 help_button_add_to_chat: "➕ Add me to chat!"
-help_button_add_alita: "➕ Add Alita to chat!"
+help_button_add_alita: "➕ Add Infinity Guard to chat!"
 help_button_share: "📤 Share"
-help_share_text: "Alita Robot — a free, open-source Telegram group management bot."
+help_share_text: "Infinity Guard — a Telegram group management and moderation bot."
 help_about_panel_hint: "\n\n📊 Admins: open the dashboard any time from the menu button next to the message box."
 help_button_commands_help: "📚 Commands & Help"
 help_button_language: "Language 🌏"
@@ -1667,13 +1667,23 @@ bot_updates_button_expired: "This button has expired, Please use the command aga
 
 # Formatting module additional strings
 formatting_press_button: "Press the button below to get Markdown Help!"
-formatting_large_options: "Alita supports a large number of formatting options to make your messages more expressive. Take a look!"
+formatting_large_options: "Infinity Guard supports a wide range of formatting options for expressive group messages. Take a look!"
 
 # Help module additional strings
-help_bot_intro: "Hey there! My name is Alita ✨.\nI'm here to help you manage your groups!\nHit /help to find out more about how to use me to my full potential.\n"
+help_bot_intro: "Hey there! I'm Infinity Guard 🛡️.\nI'm here to help you manage and protect your groups.\nUse /help to explore my commands and features.\n\nUpdates and support: <a href='https://t.me/InfinityXBots'>@InfinityXBots</a>."
 help_pm_intro: |
   Hey %s!
-  My name is Alita ✨.
+  I'm Infinity Guard 🛡️, your group management and moderation assistant.
+  
+  I can help you keep your groups organized and protected with moderation, anti-spam, CAPTCHA, filters, warnings, notes and more.
+  
+  Helpful commands:
+  - /start: Open the main menu.
+  - /help: Browse commands and features.
+  
+  For updates, questions or support, visit <a href="https://t.me/InfinityXBots">@InfinityXBots</a>.
+  
+  Made by <a href="https://t.me/InfinityXBots">InfinityXBots</a>.
 
   I am a group management bot, here to help you get around and keep the order in your groups!
   I have lots of handy features, such as flood control, a warning system, a note keeping system, and even predetermined replies on certain keywords.
@@ -1683,7 +1693,7 @@ help_pm_intro: |
   - /help: Sends this message; I'll tell you more about myself!
   - /donate: Gives you info on how to support me and my creator.
 
-  If you have any bugs or questions on how to use me, have a look at my <a href="https://alita-docs.divkix.me">website</a>, or head to @DivideSupport.
+  If you have any bugs or questions on how to use me, have a look at my <a href="https://t.me/InfinityXBots">website</a>, or head to @InfinityXBots.
 
 # Captcha module additional strings
 captcha_settings_header: "<b>Captcha Settings:</b>"
