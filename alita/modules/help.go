@@ -510,7 +510,7 @@ func (*helpRegistry) botConfig(b *gotgbot.Bot, ctx *ext.Context) error {
 
 	switch response {
 	case "step1":
-		addInfinityGuardText := tr.String("help_button_add_alita")
+		addInfinityGuardText := tr.String("help_button_add_infinity_guard")
 		doneText := tr.String("common_done")
 		iKeyboard = [][]gotgbot.InlineKeyboardButton{
 			{
