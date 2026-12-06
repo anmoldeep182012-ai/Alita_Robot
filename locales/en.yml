@@ -671,8 +671,7 @@ greetings_help_msg:
   × /cleangoodbye `<yes/no/on/off>`: Delete the old goodbye message, whenever a member leaves.
 
   × /autoapprove `<yes/no/on/off>`: Automatically approve chat join requests."
-help_about: "@%s  is one of the fastest and most feature-filled group managers.
-
+help_about: "@%s is your Telegram group management and moderation assistant.\n\nInfinity Guard is made by @InfinityXBots.\n\nKeep your community organized and protected with moderation, anti-spam, CAPTCHA, filters, warnings, notes, greetings and more.\n\nBuilt with <a href='https://go.dev/'>Go</a> for speed and reliability.\n\n<b>Current Version:</b> %s"
 
   Infinity Guard 🛡️ is developed and actively maintained by @InfinityXBots!
 
@@ -1672,6 +1671,19 @@ formatting_large_options: "Infinity Guard supports a wide range of formatting op
 # Help module additional strings
 help_bot_intro: "Hey there! I'm Infinity Guard 🛡️.\nI'm here to help you manage and protect your groups.\nUse /help to explore my commands and features.\n\nUpdates and support: <a href='https://t.me/InfinityXBots'>@InfinityXBots</a>."
 help_pm_intro: |
+  Hey %s!
+  I'm Infinity Guard 🛡️, your group management and moderation assistant.
+
+  I can help you keep your groups organized and protected with moderation, anti-spam, CAPTCHA, filters, warnings, notes and more.
+
+  Helpful commands:
+  - /start: Open the main menu.
+  - /help: Browse commands and features.
+
+  For updates, questions or support, visit <a href="https://t.me/InfinityXBots">@InfinityXBots</a>.
+
+  Made by <a href="https://t.me/InfinityXBots">InfinityXBots</a>.
+
   Hey %s!
   I'm Infinity Guard 🛡️, your group management and moderation assistant.
   
