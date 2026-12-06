@@ -147,11 +147,11 @@ func getAboutKb(tr *i18n.Translator, botUsername string) gotgbot.InlineKeyboardM
 			{
 				{
 					Text: newsChannelText,
-					Url:  "https://t.me/AlitaRobotUpdates",
+					Url:  "https://t.me/InfinityXBots",
 				},
 				{
 					Text: supportGroupText,
-					Url:  "https://t.me/DivideSupport",
+					Url:  "https://t.me/InfinityXBots",
 				},
 			},
 			{
@@ -204,7 +204,7 @@ func getStartMarkup(tr *i18n.Translator, botUsername string) gotgbot.InlineKeybo
 				},
 				{
 					Text: supportGroupText,
-					Url:  "https://t.me/DivideSupport",
+					Url:  "https://t.me/InfinityXBots",
 				},
 			},
 			{
@@ -510,12 +510,12 @@ func (*helpRegistry) botConfig(b *gotgbot.Bot, ctx *ext.Context) error {
 
 	switch response {
 	case "step1":
-		addAlitaText := tr.String("help_button_add_alita")
+		addInfinityGuardText := tr.String("help_button_add_alita")
 		doneText := tr.String("common_done")
 		iKeyboard = [][]gotgbot.InlineKeyboardButton{
 			{
 				{
-					Text: addAlitaText,
+					Text: addInfinityGuardText,
 					Url:  helpers.AddToGroupURL(b.Username),
 				},
 			},
